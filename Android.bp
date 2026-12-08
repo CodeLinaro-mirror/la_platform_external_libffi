@@ -57,7 +57,7 @@ license {
 
 genrule {
     name: "ffi_header",
-    cmd: "$(location gen_ffi_header.sh) < $(in) > $(out)",
+    cmd: "bash $(location gen_ffi_header.sh) < $(in) > $(out)",
     srcs: ["include/ffi.h.in"],
     out: ["ffi_gen.h"],
     tool_files: ["gen_ffi_header.sh"],
